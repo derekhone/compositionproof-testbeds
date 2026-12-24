@@ -1,5 +1,8 @@
 # CompositionProof-2 - Public Research Record
 
+> **Reuse terms · December 24, 2026**
+> New RF-owned material after the [previous revision](https://github.com/derekhone/compositionproof-testbeds/tree/2fe9e139af2d75f29e7e97c95086de94c013bedf) is reserved for reading and citation unless separately licensed or permitted by law. Earlier licenses remain in force for the material they cover. See [LICENSE](LICENSE).
+
 **Cross-Witness Correlation Across Quantum Hardware Calibration Epochs**
 
 Derek Hone - Remnant Fieldworks Inc.
@@ -163,4 +166,4 @@ See `CITATION.cff`. Cite as: Hone, Derek (2026). *CompositionProof-2:
 Cross-Witness Correlation Across Quantum Hardware Calibration Epochs -
 Preregistered Protocol and Epoch 1 Evidence.* Remnant Fieldworks Inc.
 
-License: CC-BY-4.0 (documents/data). Code under MIT unless noted.
+Previously published documents and data retain CC BY 4.0. Earlier code retains MIT unless otherwise noted. The [license notice](LICENSE) distinguishes earlier releases from new RF-owned material.

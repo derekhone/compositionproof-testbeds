@@ -38,7 +38,7 @@ keywords:
   - reproducibility
   - ExecutionProof
   - Coherence-Inheritance Fusion
-license: CC-BY-4.0
+license-url: "https://github.com/derekhone/compositionproof-testbeds/blob/main/LICENSE"
 date-released: 2026-09-08
 version: "1.0-epoch1"
 references:

@@ -21,8 +21,7 @@
     "ExecutionProof",
     "Coherence-Inheritance Fusion"
   ],
-  "license": "cc-by-4.0",
-  "access_right": "open",
+  "access_right": "closed",
   "version": "1.0-epoch1",
   "language": "eng",
   "related_identifiers": [
@@ -37,5 +36,5 @@
       "scheme": "doi"
     }
   ],
-  "notes": "Preregistration and post-execution evidence are kept as separate layers; the frozen preregistration is not rewritten to incorporate Epoch 1. Future versions will add epochs (1-5, 1-10, 1-15) and a final version once the preregistered minimum sample is reached and the frozen analysis is executed."
+  "notes": "Previously released documents and data retain CC BY 4.0. Earlier code retains MIT unless otherwise noted. See LICENSE for subsequent material. Preregistration and post-execution evidence are kept as separate layers; the frozen preregistration is not rewritten to incorporate Epoch 1. Future versions will add epochs (1-5, 1-10, 1-15) and a final version once the preregistered minimum sample is reached and the frozen analysis is executed."
 }
